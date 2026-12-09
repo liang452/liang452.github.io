@@ -5,7 +5,7 @@ import Projects from "./pages/Projects.jsx";
 import Art from "./pages/Art.jsx";
 import PorygonPage from "./pages/PorygonPage.jsx";
 import PCGPage from "./pages/PCG1.jsx";
-import ProjectPage from "./components/projectpage.jsx"
+import ProjectPage from "./components/ProjectPage.jsx"
 
 export default function App() {
   return (

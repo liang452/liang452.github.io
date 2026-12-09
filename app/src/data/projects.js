@@ -14,7 +14,7 @@ export const projects = [
         role: 'programmer',
         tags: ['Unity', 'C#'],
         link:'',
-        desc: 'A VR game I worked on for a Georgia Tech lab (ViRLE) to teach sustainable construction concepts.',
+        desc: 'a VR game built in C#/Unity to teach sustainabie construction concepts',
         detail:'',
     }, 
     {
@@ -39,9 +39,9 @@ export const projects = [
         slug:'pulsar-stars',
         title: 'Pulsar Star Identification',
         role: 'programmer',
-        tags: ['Python', 'Machine Learning'],
+        tags: ['Python', 'ml'],
         link:'',
-        desc:'',
+        desc:'identifying pulsar stars with numeric and image data with machine learning methods such as GMM, random forest, CNNs.',
         detail:'',
     },
     {
