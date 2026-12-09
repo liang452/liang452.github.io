@@ -50,7 +50,7 @@ button {
   background-color: #1a1a1a;
   cursor: pointer;
   transition: border-color 0.25s;
-  border-color:grey;
+  border-color:#9b9292;
 }
  button:hover{
     filter: drop-shadow(4px 5px 0px white);
@@ -75,9 +75,18 @@ button:focus-visible {
     color: white;
     outline-style:solid;
     outline-width:thin;
-    outline-color:grey;
+    outline-color:#9b9292;
 }
 
+.tag {
+  background: #3e3e3e;
+  padding:2px;
+  border-radius:5px;
+  outline-style:solid;
+  outline-width:thin;
+  outline-color:#f7f3f0;
+
+}
 .imagebox {
   border-radius:5px;
 
@@ -102,7 +111,7 @@ button:focus-visible {
     color:white;
     outline-style:solid;
     outline-width:thin;
-    outline-color:grey;
+    outline-color:#9b9292;
     
   }
 
@@ -169,15 +178,29 @@ button:focus-visible {
     color: black;
   }
 
+  .tag {
+  background: #f7f3f0;
+  padding:3px;
+  border-radius:5px;
+  margin:3px;
+  outline-color:#9b9292;
+  
+  
+}
+
   .boxcard {
     background: #f7f3f0;
-    border-radius: 8px;
+    border-radius: 5px;
     color: black;
   }
 
   .boxcard:hover {
     border-color: #64d3ff;
     background-color:#e3dcd6;
+  }
+
+  .ascii-art {
+    color: #3cad78;
   }
 
 }
