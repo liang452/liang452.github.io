@@ -19,7 +19,7 @@ a {
   text-decoration: inherit;
 }
 a:hover {
-  color: white;
+  color: #44acac;
 }
 
 body {
@@ -80,13 +80,38 @@ button:focus-visible {
 
 .tag {
   background: #3e3e3e;
-  padding:2px;
+  padding:3px;
+  border-radius:5px;
+  margin:3px;
   border-radius:5px;
   outline-style:solid;
   outline-width:thin;
   outline-color:#f7f3f0;
 
 }
+
+.highlight {
+  background:#f7f3f0;
+  color:#3e3e3e;
+  padding:3px;
+}
+
+.cursor-text::after {
+  content: "";
+  display: inline-block;
+  width: 1px;
+  height: 1em;
+  background-color: currentColor;
+  margin-left: 1px;
+  vertical-align: -0.2em;
+  animation: blink 2s step-end infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
 .imagebox {
   border-radius:5px;
 
@@ -184,9 +209,12 @@ button:focus-visible {
   border-radius:5px;
   margin:3px;
   outline-color:#9b9292;
-  
-  
 }
+
+  .highlight {
+    background:black;
+    color:#f7f3f0;
+  }
 
   .boxcard {
     background: #f7f3f0;

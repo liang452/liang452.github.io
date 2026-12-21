@@ -36,7 +36,9 @@ export default function ProjectPage() {
       }}>
       <div>
         <h3>{project.title}</h3>
-        
+        <a className="highlight cursor-text" href={project.link}>{project.link}</a>
+        <br></br>
+        <br></br>
         <div className="flex gap-2 my-3">
         {project.tags.map((tag) => (
           <span key={tag} className="tag">
@@ -47,6 +49,8 @@ export default function ProjectPage() {
       
       <p>{project.role}</p>
      <p>{project.desc}</p>
+     
+     <p>{project.detail}</p>
      </div>
     </div>
     </div>

@@ -4,9 +4,9 @@ export const projects = [
         title: 'Sashimi Survivor',
         role: 'programmer, 3D modeller/animator, UI/UX',
         tags: ['Unity', 'Blender','C#'],
-        link:'',
-        desc: 'A vampire survivors-like game made with 4 other teammates.',
-        detail:'',
+        link:'https://aphaery.itch.io/sashimi-survivor',
+        desc: 'A vampire survivors-like game made with 4 other teammates. ',
+        detail:'I worked on the UI and UI implementation of this game, as well as 3D modeling and animating the player, anchovy, and tuna enemies in Blender. I also programmed game mechanics such as dying/losing, winning, pausing, and restarting.',
     }, 
     {
         slug:'VRAPS',
